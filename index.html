@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A polished responsive website for a modern creative studio.">
+  <title>Northline Studio</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Northline Studio home">
+      <span class="brand-mark">N</span>
+      <span>Northline Studio</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Northline Studio introduction">
+      <img
+        class="hero-image"
+        src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=80"
+        alt="Modern design studio workspace with desks, plants, and natural light"
+      >
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Strategy, identity, and digital launch systems</p>
+        <h1>Northline Studio</h1>
+        <p class="hero-copy">A calm, capable web presence for teams that need to look established, explain clearly, and convert the right visitors.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Start a project</a>
+          <a class="button button-secondary" href="#work">See the work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Studio highlights">
+      <div>
+        <strong>42%</strong>
+        <span>average lift in qualified leads</span>
+      </div>
+      <div>
+        <strong>18</strong>
+        <span>launches shipped this year</span>
+      </div>
+      <div>
+        <strong>4.9/5</strong>
+        <span>client satisfaction rating</span>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2>Websites that make the next step obvious.</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80" alt="Team reviewing a product dashboard">
+          <div>
+            <span>Software</span>
+            <h3>ClearPath Analytics</h3>
+            <p>Repositioned a technical product into a focused buyer journey with stronger proof and cleaner navigation.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="Architectural model with geometric structure">
+          <div>
+            <span>Architecture</span>
+            <h3>Forma House</h3>
+            <p>Built a restrained portfolio system with immersive project pages and fast mobile browsing.</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Creative team collaborating around a table">
+          <div>
+            <span>Consulting</span>
+            <h3>Fieldnotes Group</h3>
+            <p>Turned a referral-heavy consultancy into a credible destination for new enterprise conversations.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section section-tinted">
+      <div class="section-heading">
+        <p class="eyebrow">Services</p>
+        <h2>Everything your first impression needs.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>Brand Direction</h3>
+          <p>Positioning, voice, visual direction, and messaging that help visitors understand why you matter.</p>
+        </article>
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>Website Design</h3>
+          <p>Responsive pages, high-converting layouts, interaction polish, and an editing structure that stays usable.</p>
+        </article>
+        <article class="service-card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>Launch Support</h3>
+          <p>Content cleanup, performance checks, analytics setup, and handoff so your site is ready for real traffic.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="process" class="section split-section">
+      <div class="section-heading">
+        <p class="eyebrow">Process</p>
+        <h2>Built in focused passes, not endless drift.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span>Week 1</span>
+          <h3>Clarify</h3>
+          <p>We map your audience, offers, proof, and content gaps before design starts.</p>
+        </div>
+        <div class="timeline-item">
+          <span>Week 2</span>
+          <h3>Design</h3>
+          <p>We shape the full page experience with responsive layouts and practical content systems.</p>
+        </div>
+        <div class="timeline-item">
+          <span>Week 3</span>
+          <h3>Launch</h3>
+          <p>We refine, test, publish, and leave you with a site you can confidently maintain.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section" aria-label="Client testimonial">
+      <blockquote>
+        "The site finally says what we do without making people work for it. It feels sharper, faster, and much more like us."
+      </blockquote>
+      <p>Marin Cole, Founder at ClearPath Analytics</p>
+    </section>
+
+    <section class="section faq-section">
+      <div class="section-heading">
+        <p class="eyebrow">Questions</p>
+        <h2>Quick answers before we talk.</h2>
+      </div>
+      <div class="faq-list">
+        <button class="faq-item" type="button" aria-expanded="false">
+          <span>How fast can a new site launch?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-panel">Most focused websites launch in three to six weeks, depending on content readiness and review speed.</div>
+        <button class="faq-item" type="button" aria-expanded="false">
+          <span>Can this work with an existing brand?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-panel">Yes. The process can refresh what you have or build a site around established guidelines.</div>
+        <button class="faq-item" type="button" aria-expanded="false">
+          <span>Do you help with copy?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-panel">Yes. Messaging and page copy are part of the project, so the design has substance from the start.</div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Ready for a better first impression?</h2>
+        <p>Tell us what you are building and what needs to change. We will reply with a clear next step.</p>
+      </div>
+      <form class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" autocomplete="name" placeholder="Your name">
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" autocomplete="email" placeholder="you@example.com">
+        </label>
+        <label>
+          Project
+          <textarea name="project" rows="4" placeholder="What do you want the website to do better?"></textarea>
+        </label>
+        <button class="button button-primary" type="submit">Send inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Northline Studio</span>
+    <span>Built for sharp, steady digital launches.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
